@@ -41,5 +41,6 @@
     // "noUncheckedSideEffectImports": false,
     "moduleDetection": "force",
     "skipLibCheck": true,
+    "esModuleInterop": true,
   }
 }
